@@ -69,6 +69,10 @@
 
 무료이고 기간 제한이 없습니다. 자기 로스터리에서는 PC 수에 상관없이 씁니다. 설치 파일을 다시 나눠 주거나 팔지 않습니다.
 
+**저작권:** FLAMEKEEPER의 프로그램, 화면 디자인, 아이콘, 설명서의 저작권은 가치커피에 있습니다. 무료로 드리는 것은 쓸 권리이고, 저작권을 넘기는 것은 아닙니다. 프로그램에 든 오픈소스의 저작권은 각 저작자에게 있습니다. 사용자가 넣은 로스팅 기록과 자료는 사용자의 것입니다.
+
+**역설계 금지:** 프로그램을 역설계, 디컴파일, 디스어셈블하거나 소스 코드를 뽑아내지 않습니다. 사람이 직접 하든 AI나 자동화 도구를 쓰든 같습니다. 프로그램 파일, 코드, 화면을 AI에 넣어 비슷한 프로그램을 만들거나 AI를 학습시키지 않습니다. 법에서 허용하는 경우는 예외입니다. 내 로스팅 기록을 AI로 분석하는 것은 괜찮습니다.
+
 예상 곡선과 안내는 참고용입니다. 로스터를 돌리는 동안에는 기계 옆에서 화력, 배기, 온도를 직접 봅니다.
 
 문의: [info@gachicoffee.com](mailto:info@gachicoffee.com) · [가치커피](https://www.gachicoffee.com)
@@ -137,6 +141,10 @@ Your records are saved on your PC. If you sign in with Google, they are also sav
 ### Terms and contact
 
 Free, with no time limit. Use it on as many PCs as you like within your own roastery. Please do not redistribute or sell the installer.
+
+**Copyright:** GACHI COFFEE owns the copyright in the FLAMEKEEPER program, its screen design, icons, and manual. You receive the right to use it for free; the copyright is not transferred. Open source components remain the copyright of their respective authors. The roast records and other data you enter belong to you.
+
+**No reverse engineering:** Do not reverse engineer, decompile, or disassemble the program, or extract its source code, whether by hand or with AI or automated tools. Do not feed the program files, code, or screens into AI to build a similar program or to train AI. Exceptions apply where the law allows. Analyzing your own roast records with AI is fine.
 
 Predictions and guidance are for reference only. Stay beside the machine while roasting and watch the heat, airflow, and temperature yourself.
 
