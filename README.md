@@ -109,7 +109,7 @@
 |---|---|
 | **홈** | 최근 배치, 오늘 볶을 것, 할 일, 부족한 생두 가운데 볼 카드를 고릅니다. 할 일은 정한 시각에 알립니다. |
 | **기능 찾기** | Ctrl+K를 누르고 이름을 적으면 그 화면으로 갑니다. |
-| **화면** | 한국어, 영어, 일본어와 어두운 화면이 있습니다. g·kg·lb, °C·°F를 고르고 그래프 색과 단축키도 바꿉니다. |
+| **화면** | 한국어, 영어, 일본어, 중국어(간체)와 어두운 화면이 있습니다. g·kg·lb, °C·°F를 고르고 그래프 색과 단축키도 바꿉니다. |
 | **백업과 업데이트** | 기록을 날마다 자동으로 백업합니다. 새 버전은 프로그램 안에서 설치합니다. |
 | **의견 보내기** | 불편한 점을 화면 사진과 함께 프로그램 안에서 보냅니다. |
 
@@ -253,7 +253,7 @@ Turn on the next three menus only if you need them.
 |---|---|
 | **Home** | Choose cards such as recent batches, what to roast today, to-dos, and low stock. To-dos can alert you at a set time. |
 | **Find a feature** | Press Ctrl+K and type a name to jump to that screen. |
-| **Display** | Korean, English, and Japanese, with a dark mode. Choose g, kg, or lb and °C or °F, and change graph colors and shortcuts. |
+| **Display** | Korean, English, Japanese, and Simplified Chinese, with a dark mode. Choose g, kg, or lb and °C or °F, and change graph colors and shortcuts. |
 | **Backup and updates** | Backs up your records every day. New versions install from inside the program. |
 | **Send feedback** | Report a problem with a screenshot from inside the program. |
 

@@ -4,13 +4,11 @@
 
 [한국어](README.md#한국어) · [English](README.md#english) · [日本語](README.ja.md) · 中文
 
-![烘焙助手、RoR 预测曲线、烘焙分析、库存、客户与订单、AI 助手的画面（韩文和英文）](assets/cover.png)
+![烘焙助手、RoR 预测曲线、烘焙分析、库存、客户与订单、AI 助手的画面（韩文和英文界面）](assets/cover.png)
 
 FLAMEKEEPER 是一款面向咖啡烘焙店的免费 Windows 程序。记录烘焙，并在同一处管理库存、客户与订单、成本和品质。由韩国丽水的烘焙店 GACHI COFFEE 制作，我们自己也在使用。
 
-> **目前没有中文界面。** 程序界面有韩文、英文、日文三种，使用说明也是这三种语言。安装程序只有韩文，使用说明里用图标出了要点击的按钮。
-
-**[下载](https://github.com/Gachicoffee/flamekeeper/releases/latest)** · **[使用说明（英文）](https://gachicoffee.github.io/flamekeeper/en/)** · **[更新记录（韩文）](https://github.com/Gachicoffee/flamekeeper/releases)** · **[支持开发](https://buymeacoffee.com/gachicoffee)**
+**[下载](https://github.com/Gachicoffee/flamekeeper/releases/latest)** · **[使用说明](https://gachicoffee.github.io/flamekeeper/zh/)** · **[更新记录（韩文）](https://github.com/Gachicoffee/flamekeeper/releases)** · **[支持开发](https://buymeacoffee.com/gachicoffee)**
 
 ## 主要功能
 
@@ -18,7 +16,7 @@ FLAMEKEEPER 是一款面向咖啡烘焙店的免费 Windows 程序。记录烘�
 
 ### 烘焙
 
-<img src="docs/en/img/t1.png" width="760" alt="烘焙中的画面（英文界面）。左侧是温度曲线，右侧是燃气数值和记录">
+<img src="docs/zh/img/t1.png" width="760" alt="烘焙中的画面。左侧是温度曲线，右侧是燃气数值和记录">
 
 | | |
 |---|---|
@@ -33,7 +31,7 @@ FLAMEKEEPER 是一款面向咖啡烘焙店的免费 Windows 程序。记录烘�
 
 ### 记录与分析
 
-<img src="docs/en/img/g1.png" width="760" alt="批次列表（英文界面）。上方是摘要，每锅的失重率用点表示。数据为虚构示例">
+<img src="docs/zh/img/g1.png" width="760" alt="批次列表。上方是摘要，每锅的失重率用点表示。数据为虚构示例">
 
 | | |
 |---|---|
@@ -46,7 +44,7 @@ FLAMEKEEPER 是一款面向咖啡烘焙店的免费 Windows 程序。记录烘�
 
 ### 生豆与库存
 
-<img src="docs/en/img/j1.png" width="760" alt="库存状况（英文界面）。用横条显示每支生豆还能用几天。数据为虚构示例">
+<img src="docs/zh/img/j1.png" width="760" alt="库存状况。用横条显示每支生豆还能用几天。数据为虚构示例">
 
 | | |
 |---|---|
@@ -62,7 +60,7 @@ FLAMEKEEPER 是一款面向咖啡烘焙店的免费 Windows 程序。记录烘�
 
 下面三组菜单可以只在需要时打开。
 
-<img src="docs/en/img/o7.png" width="760" alt="订单与交货（英文界面）。显示待处理的订单和每天的交货金额。数据为虚构示例">
+<img src="docs/zh/img/o7.png" width="760" alt="订单与交货。显示待处理的订单和每天的交货金额。数据为虚构示例">
 
 | | |
 |---|---|
@@ -75,7 +73,7 @@ FLAMEKEEPER 是一款面向咖啡烘焙店的免费 Windows 程序。记录烘�
 
 ### 成本与价目表
 
-<img src="docs/en/img/o10.png" width="760" alt="成本计算（英文界面）。单件成本分为生豆、损耗和人工。数据为虚构示例">
+<img src="docs/zh/img/o10.png" width="760" alt="成本计算。单件成本分为生豆、损耗和人工。数据为虚构示例">
 
 | | |
 |---|---|
@@ -85,7 +83,7 @@ FLAMEKEEPER 是一款面向咖啡烘焙店的免费 Windows 程序。记录烘�
 
 ### 品质与卫生
 
-<img src="docs/en/img/q5.png" width="760" alt="品质与卫生首页（英文界面）。显示今天要填的记录和漏填的日期。数据为虚构示例">
+<img src="docs/zh/img/q5.png" width="760" alt="品质与卫生首页。显示今天要填的记录和漏填的日期。数据为虚构示例">
 
 | | |
 |---|---|
@@ -109,9 +107,9 @@ FLAMEKEEPER 是一款面向咖啡烘焙店的免费 Windows 程序。记录烘�
 |---|---|
 | **首页** | 从最近批次、今天要烘的豆、待办事项和不足的生豆中选择要显示的卡片。待办事项可以在设定的时间提醒。 |
 | **查找功能** | 按 Ctrl+K 并输入名称，就会跳到那个画面。 |
-| **界面** | 有韩文、英文、日文和深色画面。可以选择 g、kg、lb 和 °C、°F，也可以更改曲线颜色和快捷键。 |
+| **界面** | 有简体中文、韩文、英文、日文，以及深色模式。可以选择 g、kg、lb 和 °C、°F，也可以更改曲线颜色和快捷键。 |
 | **备份与更新** | 每天自动备份记录。新版本可以在程序内安装。 |
-| **发送意见** | 在程序内把遇到的问题和截图一起发给我们。 |
+| **发送反馈** | 在程序内把遇到的问题和截图一起发给我们。 |
 
 ### 加装设备后
 
@@ -134,8 +132,8 @@ FLAMEKEEPER 是一款面向咖啡烘焙店的免费 Windows 程序。记录烘�
 
 1. 准备一台 Windows 10 或 11 电脑，以及连接烘焙机和电脑的 USB 线（USB-RS485 转换器）。
 2. 下载并打开[安装程序](https://github.com/Gachicoffee/flamekeeper/releases/latest)。出现蓝色窗口时，点击**更多信息**，再点击**仍要运行**。
-3. 安装程序是韩文。请对照[使用说明（英文）](https://gachicoffee.github.io/flamekeeper/en/)中的图点击按钮。
-4. 首次设定时把语言改为英文或日文，回答八个问题后就可以开始烘焙。
+3. 安装界面和首次设置按 Windows 的语言显示。步骤在[使用说明](https://gachicoffee.github.io/flamekeeper/zh/)中配有图片。
+4. 回答八个问题后就可以开始烘焙。
 
 有新版本时，打开程序会提示。
 
@@ -143,13 +141,13 @@ FLAMEKEEPER 是一款面向咖啡烘焙店的免费 Windows 程序。记录烘�
 
 记录保存在您的电脑里。用 Google 登录后，也会保存到您自己的 Google 云端硬盘。除了您主动发送的意见，其他内容不会传给 GACHI COFFEE。
 
-在英文界面的 **Send feedback** 中点击 Send 后，您写的内容、图片、邮箱地址、当时所在画面的名称、程序和 Windows 版本、界面语言和最近的错误记录会以邮件发给我们。画面名称、版本、界面语言和错误记录可以在发送前去掉。我们只用来修正程序和回复您。
+在**发送反馈**中点击**发送**后，您写的内容、图片、邮箱地址、当时所在画面的名称、程序和 Windows 版本、界面语言和最近的错误记录会以邮件发给我们。画面名称、版本、界面语言和错误记录可以在发送前去掉。我们只用来修正程序和回复您。
 
 ## 支持开发
 
 如果 FLAMEKEEPER 对您有帮助，欢迎在 [Buy Me a Coffee](https://buymeacoffee.com/gachicoffee) 支持开发。不支持也可以同样使用所有功能。
 
-## 使用条件与联系方式
+## 使用条款与联系方式
 
 目前免费。以后如果增加收费功能，我们会提前通知。在您自己的烘焙店内使用，不限电脑台数。请不要再次分发或出售安装程序。
 
