@@ -142,7 +142,7 @@
 
 기록은 내 PC에 저장됩니다. 구글로 로그인하면 내 구글 드라이브에도 저장됩니다. 직접 보낸 의견 말고는 가치커피로 오지 않습니다.
 
-[의견 보내기]에서 [보내기]를 누르면 적은 글과 사진, 메일 주소, 보던 화면 이름, 버전, Windows 버전, 최근 오류 기록이 가치커피 메일로 옵니다. 버전과 오류 기록은 보내기 전에 뺄 수 있습니다. 프로그램을 고치고 답장하는 데만 씁니다.
+[의견 보내기]에서 [보내기]를 누르면 적은 글과 사진, 메일 주소, 보던 화면 이름, 버전, Windows 버전, 화면 언어, 최근 오류 기록이 가치커피 메일로 옵니다. 버전, 화면 언어, 오류 기록은 보내기 전에 뺄 수 있습니다. 프로그램을 고치고 답장하는 데만 씁니다.
 
 ### 이용 조건과 문의
 
@@ -282,7 +282,7 @@ The program tells you at startup when a new version is available.
 
 Your records are saved on your PC. If you sign in with Google, they are also saved to your own Google Drive. Nothing reaches GACHI COFFEE except the feedback you choose to send.
 
-When you press Send in **Send feedback**, your message, pictures, email address, the name of the screen you were on, the program and Windows versions, and recent errors are emailed to us. You can leave out the version and error details before sending. We use them only to fix the program and to reply.
+When you press Send in **Send feedback**, your message, pictures, email address, the name of the screen you were on, the program and Windows versions, the display language, and recent errors are emailed to us. You can leave out the versions, language, and error details before sending. We use them only to fix the program and to reply.
 
 ### Terms and contact
 
