@@ -10,7 +10,7 @@
 
 로스팅을 기록하고 재고, 납품처와 주문, 원가, 품질까지 한곳에서 관리하는 무료 Windows 프로그램입니다. 여수에서 커피를 볶는 가치커피가 만들고 직접 씁니다.
 
-**[설치 파일 받기](https://github.com/Gachicoffee/flamekeeper/releases/latest)** · **[사용 설명서](https://gachicoffee.github.io/flamekeeper/)** · **[업데이트 내역](https://github.com/Gachicoffee/flamekeeper/releases)**
+**[설치 파일 받기](https://github.com/Gachicoffee/flamekeeper/releases/latest)** · **[사용 설명서](https://gachicoffee.github.io/flamekeeper/)** · **[업데이트 내역](https://github.com/Gachicoffee/flamekeeper/releases)** · **[후원하기](https://www.gachicoffee.com/shop_view/?idx=297)**
 
 ### 하는 일
 
@@ -144,6 +144,10 @@
 
 [의견 보내기]에서 [보내기]를 누르면 적은 글과 사진, 메일 주소, 보던 화면 이름, 버전, Windows 버전, 화면 언어, 최근 오류 기록이 가치커피 메일로 옵니다. 버전, 화면 언어, 오류 기록은 보내기 전에 뺄 수 있습니다. 프로그램을 고치고 답장하는 데만 씁니다.
 
+### 개발 후원
+
+도움이 됐다면 [가치커피 자사몰](https://www.gachicoffee.com/shop_view/?idx=297)에서 개발을 후원해 주세요. 후원하지 않아도 모든 기능을 똑같이 씁니다.
+
 ### 이용 조건과 문의
 
 지금은 무료입니다. 나중에 유료 기능이 생기면 미리 알립니다. 자기 로스터리에서는 PC 수에 상관없이 씁니다. 설치 파일을 다시 나눠 주거나 팔지 않습니다.
@@ -162,7 +166,7 @@
 
 FLAMEKEEPER is a free Windows program for coffee roasteries. Log your roasts and manage stock, customers and orders, costs, and quality in one place. It is made and used by GACHI COFFEE, a roastery in Yeosu, South Korea.
 
-**[Download](https://github.com/Gachicoffee/flamekeeper/releases/latest)** · **[User guide (Korean)](https://gachicoffee.github.io/flamekeeper/)** · **[Release notes (Korean)](https://github.com/Gachicoffee/flamekeeper/releases)**
+**[Download](https://github.com/Gachicoffee/flamekeeper/releases/latest)** · **[User guide (Korean)](https://gachicoffee.github.io/flamekeeper/)** · **[Release notes (Korean)](https://github.com/Gachicoffee/flamekeeper/releases)** · **[Support](https://buymeacoffee.com/gachicoffee)**
 
 ### What it does
 
@@ -283,6 +287,10 @@ The program tells you at startup when a new version is available.
 Your records are saved on your PC. If you sign in with Google, they are also saved to your own Google Drive. Nothing reaches GACHI COFFEE except the feedback you choose to send.
 
 When you press Send in **Send feedback**, your message, pictures, email address, the name of the screen you were on, the program and Windows versions, the display language, and recent errors are emailed to us. You can leave out the versions, language, and error details before sending. We use them only to fix the program and to reply.
+
+### Support development
+
+If FLAMEKEEPER helps you, please consider supporting its development on [Buy Me a Coffee](https://buymeacoffee.com/gachicoffee). Every feature works the same whether or not you do.
 
 ### Terms and contact
 
