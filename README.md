@@ -2,7 +2,7 @@
 
 # FLAMEKEEPER
 
-[한국어](#한국어) · [English](#english)
+[한국어](#한국어) · [English](#english) · [日本語](README.ja.md) · [中文](README.zh-CN.md)
 
 ![로스팅 도우미, RoR 예상 곡선, 로스팅 분석, 재고, 납품처·주문, AI 도우미 화면 / Roasting assistant, RoR forecast, roast analysis, stock, orders, and AI chat](assets/cover.png)
 
