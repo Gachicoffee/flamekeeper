@@ -8,7 +8,7 @@
 
 焙煎を記録し、在庫、取引先と注文、原価、品質までひとつで管理できる無料のWindowsプログラムです。韓国・麗水（ヨス）でコーヒーを焙煎しているGACHI COFFEEが作り、自分たちでも使っています。画面は日本語で表示できます。
 
-**[ダウンロード](https://github.com/Gachicoffee/flamekeeper/releases/latest)** · **[使い方ガイド（韓国語）](https://gachicoffee.github.io/flamekeeper/)** · **[更新履歴（韓国語）](https://github.com/Gachicoffee/flamekeeper/releases)** · **[応援する](https://buymeacoffee.com/gachicoffee)**
+**[ダウンロード](https://github.com/Gachicoffee/flamekeeper/releases/latest)** · **[使い方ガイド](https://gachicoffee.github.io/flamekeeper/ja/)** · **[更新履歴（韓国語）](https://github.com/Gachicoffee/flamekeeper/releases)** · **[応援する](https://buymeacoffee.com/gachicoffee)**
 
 ## できること
 
@@ -16,7 +16,7 @@
 
 ### 焙煎
 
-<img src="docs/img/t1.png" width="760" alt="焙煎中の画面。左に温度グラフ、右にガスの値と記録。韓国語の画面">
+<img src="docs/ja/img/t1.png" width="760" alt="焙煎中の画面。左に温度グラフ、右にガスの値と記録">
 
 | | |
 |---|---|
@@ -31,7 +31,7 @@
 
 ### 記録と分析
 
-<img src="docs/img/g1.png" width="760" alt="バッチ一覧。上に要約、各バッチの減量率を点で表示。架空のサンプルデータ、韓国語の画面">
+<img src="docs/ja/img/g1.png" width="760" alt="バッチ一覧。上に要約、各バッチの減量率を点で表示。架空のサンプルデータ">
 
 | | |
 |---|---|
@@ -44,7 +44,7 @@
 
 ### 生豆と在庫
 
-<img src="docs/img/j1.png" width="760" alt="在庫状況。生豆ごとに残りの日数を棒で表示。架空のサンプルデータ、韓国語の画面">
+<img src="docs/ja/img/j1.png" width="760" alt="在庫状況。生豆ごとに残りの日数を棒で表示。架空のサンプルデータ">
 
 | | |
 |---|---|
@@ -60,7 +60,7 @@
 
 次の三つのまとまりは、必要なときだけオンにするメニューです。
 
-<img src="docs/img/o7.png" width="760" alt="注文と納品。確認する注文と日ごとの納品金額を表示。架空のサンプルデータ、韓国語の画面">
+<img src="docs/ja/img/o7.png" width="760" alt="注文と納品。確認する注文と日ごとの納品金額を表示。架空のサンプルデータ">
 
 | | |
 |---|---|
@@ -73,7 +73,7 @@
 
 ### 原価と価格表
 
-<img src="docs/img/o10.png" width="760" alt="原価計算。1個を作る費用を生豆、ロス、人件費に分けて表示。架空のサンプルデータ、韓国語の画面">
+<img src="docs/ja/img/o10.png" width="760" alt="原価計算。1個を作る費用を生豆、ロス、人件費に分けて表示。架空のサンプルデータ">
 
 | | |
 |---|---|
@@ -83,7 +83,7 @@
 
 ### 品質と衛生
 
-<img src="docs/img/q5.png" width="760" alt="品質・衛生の最初の画面。今日書く記録と抜けた日を表示。架空のサンプルデータ、韓国語の画面">
+<img src="docs/ja/img/q5.png" width="760" alt="品質・衛生の最初の画面。今日書く記録と抜けた日を表示。架空のサンプルデータ">
 
 | | |
 |---|---|
@@ -132,7 +132,7 @@
 
 1. Windows 10または11のPCと、焙煎機をPCにつなぐUSBケーブル（USB-RS485変換器）を用意します。
 2. [インストーラー](https://github.com/Gachicoffee/flamekeeper/releases/latest)をダウンロードして開きます。青い画面が出たら**詳細情報**を押し、**実行**を押します。
-3. インストーラーの表示は韓国語です。押すボタンは[使い方ガイド（韓国語）](https://gachicoffee.github.io/flamekeeper/)に図で示しています。
+3. インストーラーの表示は韓国語です。押すボタンは[使い方ガイド](https://gachicoffee.github.io/flamekeeper/ja/)に図で示しています。
 4. 最初の設定で言語を日本語に変え、八つの質問に答えると、すぐに焙煎できます。
 
 新しいバージョンが出ると、プログラムを開いたときに知らせます。

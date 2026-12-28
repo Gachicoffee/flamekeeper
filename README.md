@@ -166,7 +166,7 @@
 
 FLAMEKEEPER is a free Windows program for coffee roasteries. Log your roasts and manage stock, customers and orders, costs, and quality in one place. It is made and used by GACHI COFFEE, a roastery in Yeosu, South Korea.
 
-**[Download](https://github.com/Gachicoffee/flamekeeper/releases/latest)** · **[User guide (Korean)](https://gachicoffee.github.io/flamekeeper/)** · **[Release notes (Korean)](https://github.com/Gachicoffee/flamekeeper/releases)** · **[Support](https://buymeacoffee.com/gachicoffee)**
+**[Download](https://github.com/Gachicoffee/flamekeeper/releases/latest)** · **[User guide](https://gachicoffee.github.io/flamekeeper/en/)** · **[Release notes (Korean)](https://github.com/Gachicoffee/flamekeeper/releases)** · **[Support](https://buymeacoffee.com/gachicoffee)**
 
 ### What it does
 
