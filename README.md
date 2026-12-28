@@ -1,4 +1,4 @@
-<img src="docs/img/icon.svg" width="72" alt="">
+<a href="https://buymeacoffee.com/gachicoffee"><img src="assets/support-en.png" width="84" align="right" alt="Support on Buy Me a Coffee"></a><a href="https://www.gachicoffee.com/shop_view/?idx=297"><img src="assets/support-ko.png" width="84" align="right" alt="후원하기 (가치커피 자사몰)"></a><img src="docs/img/icon.svg" width="72" alt="">
 
 # FLAMEKEEPER
 
