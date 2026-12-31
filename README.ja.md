@@ -123,8 +123,8 @@
 | 焙煎機 | 今の状態 |
 |---|---|
 | Easyster | 実際の機械で確認しました |
-| Easyster Smart、Probat | 接続機能はありますが、実際の機械ではまだ確認していません |
-| Diedrich IR、Aillio Bullet R1、Siemens S7 PLC、Phidget | 今のインストーラーではまだ接続できません |
+| Easyster Smart、Proaster、Giesen、Loring、Toper、Mill City、Probat、Aillio Bullet R1、Siemens S7 PLC | 接続機能はありますが、実際の機械ではまだ確認していません |
+| Diedrich IR、Aillio Bullet R2、Kaleido、Hottop、Santoker、IKAWA、Fresh Roast SR900、TC4、Phidget | 値を読むだけです。実際の機械ではまだ確認していません |
 
 一覧にない焙煎機は、温調器の説明書にある通信値を自分で入力します。焙煎機がなくても、デモで練習のバッチを焙煎できます。
 

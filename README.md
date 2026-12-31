@@ -99,7 +99,7 @@
 | | |
 |---|---|
 | **AI 도우미** | 쓰고 있는 AI를 연결하면 내 로스팅 기록을 두고 묻고 답을 받습니다. 이 PC에 설치된 AI 프로그램이나 API 키로 연결합니다. |
-| **여러 PC** | 같은 구글 계정으로 로그인하면 로스터 PC와 사무실 PC의 기록, 재고, 주문, 설정이 같아집니다. |
+| **여러 PC** | 같은 구글 계정으로 로그인하면 로스터 PC와 사무 PC의 기록, 재고, 주문, 설정이 같아집니다. |
 | **기록 가져오기** | 쓰던 Artisan 기록과 CSV를 가져옵니다. |
 | **회계 파일** | 판매, 입금, 매입을 회계 프로그램에 올릴 CSV로 만듭니다. |
 
@@ -125,8 +125,8 @@
 | 로스터 | 지금 상태 |
 |---|---|
 | 이지스터 | 실제 기계로 확인했습니다 |
-| 이지스터 스마트, 프로밧 | 연결은 들어 있지만 실제 기계로는 아직 확인하지 못했습니다 |
-| 디드릭 IR, 에일리오 불렛 R1, 지멘스 S7 PLC, Phidget | 지금 설치 파일로는 아직 연결할 수 없습니다 |
+| 이지스터 스마트, 프로스타, 기센, 로링, 토퍼, 밀시티, 프로밧, 에일리오 불렛 R1, 지멘스 S7 PLC | 연결은 들어 있지만 실제 기계로는 아직 확인하지 못했습니다 |
+| 디드릭 IR, 에일리오 불렛 R2, 칼레이도, 핫탑, 산토커, 이카와, 프레시로스트 SR900, TC4, Phidget | 값을 읽기만 합니다. 실제 기계로는 아직 확인하지 못했습니다 |
 
 목록에 없는 로스터는 온도조절기 설명서의 통신값을 직접 넣습니다. 로스터가 없어도 데모로 연습 배치를 볶아 볼 수 있습니다.
 
@@ -269,8 +269,8 @@ Turn on the next three menus only if you need them.
 | Roaster | Status |
 |---|---|
 | Easyster | Tested on a real machine |
-| Easyster Smart, Probat | Included, but not yet tested on a real machine |
-| Diedrich IR, Aillio Bullet R1, Siemens S7 PLC, Phidget | Not available in the current installer |
+| Easyster Smart, Proaster, Giesen, Loring, Toper, Mill City, Probat, Aillio Bullet R1, Siemens S7 PLC | Included, but not yet tested on a real machine |
+| Diedrich IR, Aillio Bullet R2, Kaleido, Hottop, Santoker, IKAWA, Fresh Roast SR900, TC4, Phidget | Reads values only. Not yet tested on a real machine |
 
 If your roaster is not listed, enter the communication settings from your temperature controller's manual. No roaster yet? Try a practice batch in demo mode.
 

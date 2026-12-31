@@ -123,8 +123,8 @@ FLAMEKEEPER 是一款面向咖啡烘焙店的免费 Windows 程序。记录烘�
 | 烘焙机 | 目前状态 |
 |---|---|
 | Easyster | 已在实机上确认 |
-| Easyster Smart、Probat | 已有连接功能，但还没有在实机上确认 |
-| Diedrich IR、Aillio Bullet R1、Siemens S7 PLC、Phidget | 目前的安装程序还不能连接 |
+| Easyster Smart、Proaster、Giesen、Loring、Toper、Mill City、Probat、Aillio Bullet R1、Siemens S7 PLC | 已有连接功能，但还没有在实机上确认 |
+| Diedrich IR、Aillio Bullet R2、Kaleido、Hottop、三豆客（Santoker）、IKAWA、Fresh Roast SR900、TC4、Phidget | 只读取数值，还没有在实机上确认 |
 
 列表中没有的烘焙机，请按温控器说明书自行填写通信参数。没有烘焙机也可以用演示模式练习。
 
